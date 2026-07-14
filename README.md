@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm 3iik 👋
 
-<!--
-**3iiik/3iiik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught full-stack developer from Algeria.
 
-Here are some ideas to get you started:
+I build modern websites, web applications, and interactive digital experiences with **Next.js, React, TypeScript, and Tailwind CSS**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚧 Currently working on
+- **Forca** — a modern productivity platform currently under active development.
+- **3iik Studio** — my portfolio and web development studio where I design and build modern websites for businesses.
+
+### 🎯 Goal
+I'm currently learning **Python, mathematics, and AI** with the goal of becoming a **Machine Learning Engineer**.
+
+### 📫 Reach me
+- **X (Twitter):** https://x.com/the3iik
+
+---
+
+Always building. Always learning. 🚀
