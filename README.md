@@ -5,8 +5,8 @@ Self-taught full-stack developer from Algeria.
 I build modern websites, web applications, and interactive digital experiences with **Next.js, React, TypeScript, and Tailwind CSS**.
 
 ### 🚧 Currently working on
-- **Forca** — a modern productivity platform currently under active development.
-- **3iik Studio** — my portfolio and web development studio where I design and build modern websites for businesses.
+- **[Forca](https://3iiik.github.io/Forca/)** — a modern productivity platform currently under active development.
+- **[3iik Studio](https://3iik-studio.vercel.app/)** — my portfolio and web development studio.
 
 ### 🎯 Goal
 I'm currently learning **Python, mathematics, and AI** with the goal of becoming a **Machine Learning Engineer**.
