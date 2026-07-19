@@ -1,8 +1,8 @@
-# Hi, I'm 3iik 👋
+# I'm 3iik 
 
 Self-taught full-stack developer from Algeria.
 
-I build modern websites, web applications, and interactive digital experiences with **Next.js, React, TypeScript, and Tailwind CSS**.
+I build modern websites, web applications, and interactive digital experiences with **Next.js, React, TypeScript, and Tailwind CSS**, and i talk english, french, arabic fluently.
 
 ### 🚧 Currently working on
 - **[Forca](https://3iiik.github.io/Forca/)** — a modern productivity platform currently under active development.
@@ -13,6 +13,7 @@ I'm currently learning **Python, mathematics, and AI** with the goal of becoming
 
 ### 📫 Reach me
 - **X (Twitter):** https://x.com/the3iik
+
 
 ---
 
