@@ -3,8 +3,8 @@
 Self-taught full-stack developer from Algeria.
 
 ###  Currently working on
-- **[Forca](https://3iiik.github.io/Forca/)** — a modern productivity platform currently under active development.
-- **[3iik Studio](https://3iik.vercel.app/en)** — my portfolio and web development studio.
+- **[Forca](https://3iiik.github.io/Forca/)** : a modern productivity platform currently under active development.
+- **[3iik Studio](https://3iik.vercel.app/en)** : my portfolio and web development studio.
 
 ###  Goal
 I'm currently learning **Python, mathematics, and AI** with the goal of becoming a **Machine Learning Engineer**.
